@@ -1,11 +1,56 @@
-<!DOCTYPE html>
+
+   <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CSS Three Ways</title>
+
+    <!-- Document Level / Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+        }
+
+        .internal-box {
+            background-color: lightblue;
+            padding: 20px;
+            margin: 20px auto;
+            width: 60%;
+            text-align: center;
+        }
+    </style>
+
+   
+    <link rel="stylesheet" href="./css/style.css">
 </head>
+
 <body>
+
     
+    <h1 style="color: red; text-decoration: underline;">
+        Simple Webpage Using CSS
+    </h1>
+
+  
+    <div class="internal-box">
+        <h2>Document Level CSS</h2>
+        <p>This section is styled using CSS written inside the HTML file.</p>
+    </div>
+
+    
+    <div class="external-box">
+        <h2>External CSS</h2>
+        <p>This section is styled using a separate style.css file.</p>
+    </div>
+
 </body>
-</html>
+</html> 
